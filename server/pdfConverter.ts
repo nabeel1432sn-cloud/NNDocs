@@ -2,7 +2,9 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { PDFDocument, StandardFonts, rgb } from 'pdf-lib';
 
-export const CONVERTED_DIR = path.resolve(process.cwd(), 'data', 'converted');
+export const CONVERTED_DIR = process.env.VERCEL
+  ? path.resolve('/tmp', 'nndocs-data', 'converted')
+  : path.resolve(process.cwd(), 'data', 'converted');
 const SAFE_DOC_ID_REGEX = /^doc-[a-f0-9-]{8,64}$/i;
 
 function sanitizeForWinAnsi(input: string): string {

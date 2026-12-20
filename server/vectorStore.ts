@@ -16,7 +16,9 @@ interface PersistedVectorStore {
   queryHistory: QueryRecord[];
 }
 
-const STORE_DIR = path.resolve(process.cwd(), 'data');
+const STORE_DIR = process.env.VERCEL
+  ? path.resolve('/tmp', 'nndocs-data')
+  : path.resolve(process.cwd(), 'data');
 const STORE_PATH = path.resolve(STORE_DIR, 'vector-store.json');
 const MAX_HISTORY_ITEMS = 60;
 
