@@ -40,7 +40,7 @@ Copy `.env.example` to `.env` locally (never commit `.env` to Git):
 | :--- | :--- | :--- |
 | `SARVAM_API_KEY` | Server only | Sarvam AI `api-subscription-key` credential |
 | `SARVAM_MODEL` | Server only | Optional Sarvam chat model (default: `sarvam-105b`) |
-| `SARVAM_API_URL` | Server only | Optional HTTPS Sarvam v2 chat completions URL (`https://api.sarvam.ai/v2/chat/completions`) |
+| `SARVAM_API_URL` | Server only | Optional HTTPS Sarvam chat completions endpoint URL |
 | `GEMINI_API_KEY` | Server only | Vector embeddings (`gemini-embedding-2`, optional TF-IDF fallback) |
 | `APP_URL` | Server only | Public URL injected by the hosting platform |
 
