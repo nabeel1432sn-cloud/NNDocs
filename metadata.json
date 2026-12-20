@@ -1,0 +1,6 @@
+{
+  "name": "KaveriDocs — RAG Knowledge Assistant",
+  "description": "A Retrieval-Augmented Generation document search and Q&A assistant integrating Sarvam AI and Gemini with persistent vector storage, source citations, and grounded answer verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
